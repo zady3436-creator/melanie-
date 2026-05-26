@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acoso Escolar</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Cinzel:wght@500;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Poppins', sans-serif;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+    url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1600&auto=format&fit=crop');
+
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+
+    color:white;
+}
+
+header{
+    position:relative;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    overflow:hidden;
+}
+
+.contenido-header{
+    position:relative;
+    animation:aparecer 2s ease;
+    padding:20px;
+}
+
+.contenido-header h1{
+
+    font-family:'Cinzel', serif;
+
+    font-size:75px;
+
+    color:#facc15;
+
+    letter-spacing:3px;
+
+    text-shadow:
+    0 0 10px rgba(250,204,21,0.8),
+    0 0 20px rgba(250,204,21,0.5);
+
+    margin-bottom:25px;
+}
+
+.contenido-header p{
+
+    font-size:24px;
+
+    color:#e2e8f0;
+
+    margin-bottom:35px;
+
+    text-shadow:0 0 10px rgba(0,0,0,0.8);
+}
+
+.btn{
+
+    text-decoration:none;
+
+    background:linear-gradient(45deg,#2563eb,#7c3aed);
+
+    color:white;
+
+    padding:16px 38px;
+
+    border-radius:40px;
+
+    font-weight:bold;
+
+    font-size:18px;
+
+    transition:0.4s;
+
+    display:inline-block;
+
+    box-shadow:0 5px 20px rgba(37,99,235,0.5);
+}
+
+.btn:hover{
+
+    transform:translateY(-5px) scale(1.08);
+
+    background:linear-gradient(45deg,#1d4ed8,#6d28d9);
+
+    box-shadow:0 10px 30px rgba(124,58,237,0.7);
+}
+
+.intro{
+
+    width:90%;
+
+    max-width:1200px;
+
+    margin:60px auto;
+
+    background:rgba(255,255,255,0.08);
+
+    backdrop-filter:blur(10px);
+
+    border:1px solid rgba(255,255,255,0.2);
+
+    border-radius:30px;
+
+    padding:50px;
+
+    text-align:center;
+}
+
+.intro h2{
+
+    font-family:'Cinzel', serif;
+
+    font-size:45px;
+
+    color:#facc15;
+
+    margin-bottom:25px;
+}
+
+.intro p{
+
+    font-size:20px;
+
+    line-height:1.9;
+
+    color:#f1f5f9;
+}
+
+.imagen-principal{
+
+    width:85%;
+
+    margin-top:35px;
+
+    border-radius:25px;
+
+    transition:0.5s;
+
+    box-shadow:0 10px 30px rgba(0,0,0,0.5);
+}
+
+.imagen-principal:hover{
+
+    transform:scale(1.03);
+}
+
+.tarjetas{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:30px;
+
+    width:90%;
+
+    margin:60px auto;
+}
+
+.card{
+
+    background:rgba(255,255,255,0.08);
+
+    backdrop-filter:blur(10px);
+
+    border:1px solid rgba(255,255,255,0.2);
+
+    padding:35px;
+
+    border-radius:25px;
+
+    text-align:center;
+
+    transition:0.5s;
+
+    color:white;
+}
+
+.card:hover{
+
+    transform:translateY(-12px) scale(1.03);
+
+    box-shadow:0 10px 30px rgba(0,0,0,0.5);
+}
+
+.card h3{
+
+    font-family:'Cinzel', serif;
+
+    font-size:28px;
+
+    color:#facc15;
+
+    margin-bottom:15px;
+}
+
+.card p{
+
+    color:#e2e8f0;
+
+    margin-bottom:20px;
+
+    line-height:1.7;
+}
+
+.card a{
+
+    text-decoration:none;
+
+    color:white;
+
+    background:linear-gradient(45deg,#2563eb,#7c3aed);
+
+    padding:12px 24px;
+
+    border-radius:25px;
+
+    display:inline-block;
+
+    transition:0.4s;
+}
+
+.card a:hover{
+
+    transform:scale(1.08);
+}
+
+footer{
+
+    background:rgba(0,0,0,0.7);
+
+    color:#f8fafc;
+
+    text-align:center;
+
+    padding:25px;
+
+    margin-top:50px;
+
+    font-size:18px;
+}
+
+@keyframes aparecer{
+
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+@media(max-width:768px){
+
+    .contenido-header h1{
+        font-size:45px;
+    }
+
+    .contenido-header p{
+        font-size:18px;
+    }
+
+    .intro h2{
+        font-size:35px;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="contenido-header">
+
+        <h1>NO AL ACOSO ESCOLAR</h1>
+
+        <p>
+            Construyamos escuelas seguras, libres de violencia y llenas de respeto.
+        </p>
+
+        <a href="que-es.html" class="btn">
+            Conocer Más
+        </a>
+
+    </div>
+
+</header>
+
+<section class="intro">
+
+    <h2>¿Por qué es importante hablar del bullying?</h2>
+
+    <p>
+        El acoso escolar es un problema que afecta a millones de estudiantes en todo el mundo.
+        Puede provocar daños emocionales, físicos y psicológicos que afectan la vida de quienes lo sufren.
+        Hablar del bullying ayuda a crear conciencia y fomenta el respeto entre estudiantes.
+    </p>
+
+    <img 
+    src="https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&w=1200&auto=format&fit=crop"
+    alt="Acoso Escolar"
+    class="imagen-principal">
+
+</section>
+
+<section class="tarjetas">
+
+    <div class="card">
+
+        <h3>¿Qué es?</h3>
+
+        <p>
+            Aprende qué es el bullying y cómo identificarlo en las escuelas.
+        </p>
+
+        <a href="que-es.html">
+            Entrar
+        </a>
+
+    </div>
+
+    <div class="card">
+
+        <h3>Tipos</h3>
+
+        <p>
+            Descubre los diferentes tipos de acoso escolar y sus consecuencias.
+        </p>
+
+        <a href="tipos.html">
+            Entrar
+        </a>
+
+    </div>
+
+    <div class="card">
+
+        <h3>Estadísticas</h3>
+
+        <p>
+            Observa gráficas y datos importantes sobre el bullying.
+        </p>
+
+        <a href="estadisticas.html">
+            Entrar
+        </a>
+
+    </div>
+
+    <div class="card">
+
+        <h3>Prevención</h3>
+
+        <p>
+            Aprende acciones importantes para prevenir el acoso escolar.
+        </p>
+
+        <a href="prevencion.html">
+            Entrar
+        </a>
+
+    </div>
+
+    <div class="card">
+
+        <h3>Videos</h3>
+
+        <p>
+            Mira videos informativos sobre el bullying y cómo evitarlo.
+        </p>
+
+        <a href="videos.html">
+            Entrar
+        </a>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <p>
+        Proyecto Escolar | Concientización sobre el Acoso Escolar
+    </p>
+
+</footer>
+
+</body>
+</html>
